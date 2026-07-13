@@ -1,0 +1,37 @@
+{
+  "tile": 16,
+  "width": 1216,
+  "height": 768,
+  "grid": {
+    "w": 76,
+    "h": 48
+  },
+  "scale": 2,
+  "source": "roguelike-rpg-pack",
+  "playbook": "roguelike_playbook.json v10",
+  "packs": [
+    "Roguelike RPG Pack \u2014 Kenney CC0 (sole art source)"
+  ],
+  "credit": "Assets by Kenney (www.kenney.nl) CC0 \u2014 Roguelike RPG Pack.",
+  "da": {
+    "goal": "serious-game architect floor-plan",
+    "walls": "mass\u2192carve\u2192partition\u2192openings replace",
+    "openings": "door=150 / room=trou\u00e9e / window=215; architect rhythm (spacing 4\u20135, clear_door\u22652, clear corners, max 2 on depts)",
+    "floors": "office=120 hall=698 carpet=980",
+    "furniture": "desk+chair+cabinet on floor, inset from walls",
+    "roof": "Sample1 bulk roof + thin fa\u00e7ade; corners transparent over grass",
+    "spatial_invariants": [
+      "no opening outside wall_cells",
+      "no furniture outside floor_cells",
+      "no free-floating props on esplanade",
+      "roof covers bulk; fa\u00e7ade \u22642 rows",
+      "windows never adjacent to door; E/W sparser than main fa\u00e7ade"
+    ]
+  },
+  "layers": {
+    "ground": "ground.png",
+    "roofs": "roofs.png",
+    "interiors": "interiors.png"
+  },
+  "hotspots": 38
+}
